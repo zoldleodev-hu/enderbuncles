@@ -1,0 +1,9 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "enderbuncles:item/starbuncle_charm",
+    "layer1": "enderbuncles:item/starbuncle_charm_left",
+    "layer2": "enderbuncles:item/starbuncle_charm_middle",
+    "layer3": "enderbuncles:item/starbuncle_charm_right"
+  }
+}

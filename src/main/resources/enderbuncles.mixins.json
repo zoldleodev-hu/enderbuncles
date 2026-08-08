@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "hu.zoldleo.enderbuncles.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "DecideStarbyActionStateMixin",
+    "FindItemStateMixin",
+    "StarbuncleCharmMixin",
+    "StarbuncleMixin",
+    "StarbyTransportBehaviorMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

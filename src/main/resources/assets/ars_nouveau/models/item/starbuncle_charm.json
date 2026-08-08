@@ -1,0 +1,14 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ars_nouveau:item/starbuncle_charm"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "enderbuncles:frequency": 1
+      },
+      "model": "enderbuncles:item/starbuncle_charm"
+    }
+  ]
+}
